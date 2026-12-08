@@ -40,6 +40,7 @@ pages. Every call is in [docs/REPRODUCTION.md](docs/REPRODUCTION.md).
 | 4 | github.com/pricing, ten minutes later | `recheck(0)` | **Says it**, change: `unchanged: SAYS` |
 | 5 | [demo shop](https://pagenotary-demo-bars26.vercel.app/offer.html) | statement: "Orders placed before 20 December arrive before Christmas" | **Says it**, quote: "Orders placed before 20 December arrive before Christmas." |
 | 6 | the demo shop after it changed its page | `recheck(5)` | **Says otherwise**, change: `SAYS -> CONTRADICTS`, quote: "Because of a carrier strike, orders no longer arrive before Christmas." Record 5 still reads **Says it**. |
+| 7 | vercel.com/pricing, from the site with MetaMask | statement: "Vercel Pro costs $20 a month" | **Says it**, quote: "Pro Popular $20 /mo. Everything you need to build and scale your app." ([tx](https://explorer-studio.genlayer.com/tx/0x0fae3a41e8a30507a5ed90b8ea99d285656fc2362df71362da5c0602b858311c), FINALIZED) |
 
 The demo shop's page was changed between records 5 and 6 ([before](demo-site/offer.before.html) and
 [after](demo-site/offer.html) differ in one sentence). That is the case PageNotary is for: the shop
