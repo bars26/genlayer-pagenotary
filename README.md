@@ -4,7 +4,8 @@
 a statement. The record keeps the time, the outcome, a quote copied from the page and a hash of its text, and it never
 changes: reading the page again adds a new record.**
 
-**Try it:** [pagenotary-bars26.vercel.app](https://pagenotary-bars26.vercel.app) (GenLayer Studio, test GEN only)
+**Try it:** [pagenotary-bars26.vercel.app](https://pagenotary-bars26.vercel.app) (GenLayer Studio, test GEN only) ·
+**Demo video (47 s):** [youtu.be/dDGiQB5YPLQ](https://youtu.be/dDGiQB5YPLQ)
 
 Prices, refund promises, delivery dates, terms and official statements live on web pages, and web pages change. When
 people later disagree about what a page said, the usual proofs are a screenshot, which is easy to fake, or one archive
