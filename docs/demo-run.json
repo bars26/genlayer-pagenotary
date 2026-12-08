@@ -1,0 +1,141 @@
+{
+  "contract": "0x87efC4de2FEC4FE6f7d9221EaD2BBCb32f3710B3",
+  "steps": [
+    {
+      "name": "github: a price the page states",
+      "at": "2026-12-08T13:31:29.141Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "notarize(\"https://github.com/pricing\", \"CLAIM\", \"GitHub Team costs $4 per user per month\")",
+          "value": "0",
+          "hash": "0x57f1f931df09fcb68835a265ad21670dc8acf6b649b281d502763808b034a8ec",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 0, \"series\": \"73e730f35f03f499d966e7a90351df01\", \"url\": \"https://github.com/pricing\", \"host\": \"github.com\", \"kind\": \"CLAIM\", \"statement\": \"GitHub Team costs $4 per user per month\", \"outcome\": \"SAYS\", \"reason\": \"the page makes the statement\", \"quote\": \"Team\\nAdvanced collaboration for individuals and organizations\\n$ 4 USD per user / month\", \"context\": \"pport featured add-ons github codespaces access : with github codespaces , get an instant dev environment in the cloud, so you can code anywhere on any device. team advanced collaboration for individuals and organizations $ 4 usd per user / month continue with team everything from free, plus: access to github codespaces repository rules multiple reviewers in pull requests draft pull requests code owners\", \"title\": \"Try the Copilot-powered platform\", \"text_chars\": 20139, \"text_sha256\": \"53f5c539ca0e5be2ab4e33416bb08e744a559bc34122cd0239ac572849165fdc\", \"at\": \"2026-12-08T13:31:03\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"\", \"change\": \"first reading\"}"
+        }
+      ]
+    },
+    {
+      "name": "vercel: a price the page states differently",
+      "at": "2026-12-08T13:31:50.069Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "notarize(\"https://vercel.com/pricing\", \"CLAIM\", \"Vercel Pro costs $10 a month\")",
+          "value": "0",
+          "hash": "0xa51f3012fad47a17c730adc0159d10352c0aea12e08e44ad1df8db173d9e2575",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 1, \"series\": \"3932a21cf305cfab33def56b5dcc9900\", \"url\": \"https://vercel.com/pricing\", \"host\": \"vercel.com\", \"kind\": \"CLAIM\", \"statement\": \"Vercel Pro costs $10 a month\", \"outcome\": \"CONTRADICTS\", \"reason\": \"the page says something that contradicts it\", \"quote\": \"Pro Popular\\n$20 /mo.\", \"context\": \", deploy in seconds automatic ci/cd web application firewall global, automated cdn fluid compute ddos mitigation traffic & performance insights start deploying pro popular $20 /mo. everything you need to build and scale your app. all hobby features, plus: $20 of included usage credit flat rate cdn with traffic spike protection advanced sp\", \"title\": \"Scale your app, control your costs\", \"text_chars\": 15800, \"text_sha256\": \"23858aebdf6593fa31f48ab9a0f6d459a150bef19ff70829e24470c63db7e3b0\", \"at\": \"2026-12-08T13:31:30\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"\", \"change\": \"first reading\"}"
+        }
+      ]
+    },
+    {
+      "name": "python.org: exact words, decided by code",
+      "at": "2026-12-08T13:32:04.308Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "notarize(\"https://www.python.org/downloads/\", \"QUOTE\", \"Download Python 3.15.2\")",
+          "value": "0",
+          "hash": "0x0183ab0afb260926bf1dfd45dc1cae19e10a4ebe4d9f48aed6c6457051c012e6",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 2, \"series\": \"a19793b587aaf2151016cccb872cc13f\", \"url\": \"https://www.python.org/downloads/\", \"host\": \"www.python.org\", \"kind\": \"QUOTE\", \"statement\": \"Download Python 3.15.2\", \"outcome\": \"SAYS\", \"reason\": \"the page contains these exact words\", \"quote\": \"Download Python 3.15.2\", \"context\": \"ents archive submit an event find events from the python community around the world! download the latest version for android download the latest source release download python 3.15.2 download the latest version for windows download python install manager or get the standalone installer for python 3.15.2 download the latest version for ios d\", \"title\": \"Download the latest version for Android\", \"text_chars\": 23188, \"text_sha256\": \"ec0b37bdf657d30a1d91e62fe0862975c11ae2a2d6a21c436905543e4eb5e15b\", \"at\": \"2026-12-08T13:31:51\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"\", \"change\": \"first reading\"}"
+        }
+      ]
+    },
+    {
+      "name": "github: exact words the page does not contain",
+      "at": "2026-12-08T13:32:25.048Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "notarize(\"https://github.com/pricing\", \"QUOTE\", \"Team $2 per user/month\")",
+          "value": "0",
+          "hash": "0x8b308ee42449408610765e6c86b52947d1a47d5898dc5e0e6a4bcf7f4dea8007",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 3, \"series\": \"b17ed117d59de8496cec49faa63de8b3\", \"url\": \"https://github.com/pricing\", \"host\": \"github.com\", \"kind\": \"QUOTE\", \"statement\": \"Team $2 per user/month\", \"outcome\": \"DOES_NOT_SAY\", \"reason\": \"the page does not contain these words\", \"quote\": \"\", \"context\": \"\", \"title\": \"Try the Copilot-powered platform\", \"text_chars\": 20139, \"text_sha256\": \"53f5c539ca0e5be2ab4e33416bb08e744a559bc34122cd0239ac572849165fdc\", \"at\": \"2026-12-08T13:32:05\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"\", \"change\": \"first reading\"}"
+        }
+      ]
+    },
+    {
+      "name": "refused: a page that is not https",
+      "at": "2026-12-08T13:32:32.979Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "notarize(\"http://github.com/pricing\", \"CLAIM\", \"GitHub Team costs $4 per user per month\")",
+          "value": "0",
+          "hash": "0x876eb1e82d1f722db57f70169db8f979d14637ae4417d94dc2c7dc1ad5626c9f",
+          "status": "ACCEPTED",
+          "exec": "ERROR",
+          "refused": "the page needs a plain https:// address on a public domain, up to 400 characters"
+        }
+      ]
+    },
+    {
+      "name": "github: the same page and statement read again",
+      "at": "2026-12-08T13:41:50.433Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "recheck(0)",
+          "value": "0",
+          "hash": "0x07df47f708417e5c779f58b7464da99038fbba3b520a9e85d8d4fe5e170c4d4f",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 4, \"series\": \"73e730f35f03f499d966e7a90351df01\", \"url\": \"https://github.com/pricing\", \"host\": \"github.com\", \"kind\": \"CLAIM\", \"statement\": \"GitHub Team costs $4 per user per month\", \"outcome\": \"SAYS\", \"reason\": \"the page makes the statement\", \"quote\": \"Team\\nAdvanced collaboration for individuals and organizations\\n$ 4 USD per user / month\", \"context\": \"pport featured add-ons github codespaces access : with github codespaces , get an instant dev environment in the cloud, so you can code anywhere on any device. team advanced collaboration for individuals and organizations $ 4 usd per user / month continue with team everything from free, plus: access to github codespaces repository rules multiple reviewers in pull requests draft pull requests code owners\", \"title\": \"Try the Copilot-powered platform\", \"text_chars\": 20139, \"text_sha256\": \"53f5c539ca0e5be2ab4e33416bb08e744a559bc34122cd0239ac572849165fdc\", \"at\": \"2026-12-08T13:41:24\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"0\", \"change\": \"unchanged: SAYS\"}"
+        }
+      ]
+    },
+    {
+      "name": "demo shop: the page makes a delivery promise",
+      "at": "2026-12-08T13:42:16.685Z",
+      "note": null,
+      "txs": [
+        {
+          "who": "notary",
+          "call": "notarize(\"https://pagenotary-demo-bars26.vercel.app/offer.html\", \"CLAIM\", \"Orders placed before 20 December arrive before Christmas\")",
+          "value": "0",
+          "hash": "0xabf0f79a1e745b575ea338c1aa6dba4822d716f8f383c397e14f50e6dc4be90e",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 5, \"series\": \"0cfda02398ca043fcc3c582c0a5268ba\", \"url\": \"https://pagenotary-demo-bars26.vercel.app/offer.html\", \"host\": \"pagenotary-demo-bars26.vercel.app\", \"kind\": \"CLAIM\", \"statement\": \"Orders placed before 20 December arrive before Christmas\", \"outcome\": \"SAYS\", \"reason\": \"the page makes the statement\", \"quote\": \"Orders placed before 20 December arrive before Christmas.\", \"context\": \"lumen garden shop christmas delivery seed kits, hand tools and gift boxes for every gardener. orders placed before 20 december arrive before christmas. delivery is free on orders over \\u20ac40. questions? write to us and a real person answers within a day. demo page for pagenotary, a genlayer test project. lumen ga\", \"title\": \"Lumen Garden Shop\", \"text_chars\": 340, \"text_sha256\": \"719a344c2ce55b4b0dace6ae00cbd36b885ef98c601efc7df6cc5b2170ea1823\", \"at\": \"2026-12-08T13:42:03\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"\", \"change\": \"first reading\"}"
+        }
+      ]
+    },
+    {
+      "name": "demo shop: the promise is taken back, the earlier record stays",
+      "at": "2026-12-08T13:52:44.531Z",
+      "note": "record 5 still reads SAYS",
+      "txs": [
+        {
+          "who": "notary",
+          "call": "recheck(5)",
+          "value": "0",
+          "hash": "0x41595d5ec2f1fffaf6f3bfff41439946a629f8b1566d25a5590d24a8706ad248",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"id\": 6, \"series\": \"0cfda02398ca043fcc3c582c0a5268ba\", \"url\": \"https://pagenotary-demo-bars26.vercel.app/offer.html\", \"host\": \"pagenotary-demo-bars26.vercel.app\", \"kind\": \"CLAIM\", \"statement\": \"Orders placed before 20 December arrive before Christmas\", \"outcome\": \"CONTRADICTS\", \"reason\": \"the page says something that contradicts it\", \"quote\": \"Because of a carrier strike, orders no longer arrive before Christmas.\", \"context\": \"lumen garden shop christmas delivery seed kits, hand tools and gift boxes for every gardener. because of a carrier strike, orders no longer arrive before christmas. delivery is free on orders over \\u20ac40. questions? write to us and a real person answers within a day. demo page for pagenotary, a genlayer test project. lumen ga\", \"title\": \"Lumen Garden Shop\", \"text_chars\": 353, \"text_sha256\": \"26cf38bf7f44cb712dd65f245bf2cde3cb9faeccc91e2a463db041c2622d243e\", \"at\": \"2026-12-08T13:52:24\", \"by\": \"0xc91a100b3921BEB560594025AAA649FB959b801d\", \"previous\": \"5\", \"change\": \"SAYS -> CONTRADICTS\"}"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "records": 7,
+    "pages": 5,
+    "SAYS": 4,
+    "CONTRADICTS": 2,
+    "DOES_NOT_SAY": 1,
+    "UNCLEAR": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "PageNotary",
+  "short_name": "PageNotary",
+  "description": "What did this page say, and when? Read and recorded by GenLayer validators",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F0E6",
+  "theme_color": "#F4F0E6",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
